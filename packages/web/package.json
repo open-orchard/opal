@@ -12,6 +12,6 @@
     "@opal/engine": "*"
   },
   "devDependencies": {
-    "vite": "^8.4.0"
+    "vite": "^8.4.5"
   }
 }
